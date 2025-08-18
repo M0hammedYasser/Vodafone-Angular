@@ -1,0 +1,40 @@
+<div class="body">
+  <div class="register-container">
+    <div class="image-container">
+      <img src="assets/vodafone.png" alt="Users Photo">
+    </div>
+
+    <div class="form-container">
+      <h3 class="text-center mb-3">Register</h3>
+      <form (submit)="register()">
+
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Name" id="name"
+                 name="name" [(ngModel)]="user.name" required>
+        </div>
+
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Username" id="username"
+                 name="username" [(ngModel)]="user.username" required>
+        </div>
+
+        <div class="mb-3">
+          <input type="password" class="form-control" placeholder="Password" id="password"
+                 name="password" [(ngModel)]="user.password" required>
+        </div>
+
+        <div class="mb-3">
+          <input type="password" class="form-control" placeholder="Confirm Password" id="confirmPassword"
+                 name="confirmPassword" [(ngModel)]="user.confirmPassword" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Register</button>
+
+        <div class="text-center mt-3">
+          <span>Already have an account? </span>
+          <a routerLink="/login">Login</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

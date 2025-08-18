@@ -1,0 +1,29 @@
+<div class="container mt-4 pT-50px">
+  <div class="card shadow-sm border-0">
+    <div class="card-header bg-white border-0">
+      <h4 class="mb-0">{{ isEdit ? 'Edit Employee' : 'Add New Employee' }}</h4>
+    </div>
+    <div class="card-body">
+      <form (ngSubmit)="onSubmit()" #empForm="ngForm">
+        <div class="mb-3">
+          <label class="form-label">First Name</label>
+          <input type="text" class="form-control" [(ngModel)]="employee.firstName" name="firstName" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Last Name</label>
+          <input type="text" class="form-control" [(ngModel)]="employee.lastName" name="lastName" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" [(ngModel)]="employee.email" name="email" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Position</label>
+          <input type="text" class="form-control" [(ngModel)]="employee.position" name="position">
+        </div>
+        <button type="submit" class="btn btn-success" [disabled]="empForm.invalid">Save</button>
+        <button type="button" class="btn btn-secondary ms-2" routerLink="/employees">Cancel</button>
+      </form>
+    </div>
+  </div>
+</div>
